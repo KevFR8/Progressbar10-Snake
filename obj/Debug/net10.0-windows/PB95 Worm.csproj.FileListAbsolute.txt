@@ -1,0 +1,23 @@
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\bin\Debug\net10.0-windows\PB95 Worm.exe
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\bin\Debug\net10.0-windows\PB95 Worm.deps.json
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\bin\Debug\net10.0-windows\PB95 Worm.runtimeconfig.json
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\bin\Debug\net10.0-windows\PB95 Worm.runtimeconfig.dev.json
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\bin\Debug\net10.0-windows\PB95 Worm.dll
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\bin\Debug\net10.0-windows\PB95 Worm.pdb
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\App.g.cs
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\PB95 Worm_MarkupCompile.cache
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\PB95 Worm_MarkupCompile.lref
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\App.baml
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\PB95 Worm.g.resources
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\PB95 Worm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\PB95 Worm.AssemblyInfoInputs.cache
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\PB95 Worm.AssemblyInfo.cs
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\PB95 Worm.csproj.CoreCompileInputs.cache
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\PB95 Worm.dll
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\refint\PB95 Worm.dll
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\PB95 Worm.pdb
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\PB95 Worm.genruntimeconfig.cache
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\ref\PB95 Worm.dll
+C:\Users\KevFR\source\repos\PB95 Worm\PB95 Worm\obj\Debug\net10.0-windows\PB95 Worm.csproj.Up2Date
