@@ -5,10 +5,20 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:PB95_Worm"
         mc:Ignorable="d"
-        Title="PB10 Snake" Height="450" Width="800"
+        Title="Progressbar 10 Snake" Height="640" Width="512"
         Background="{StaticResource BackgroundColor}"
-        WindowStartupLocation="CenterScreen">
+        WindowStartupLocation="CenterScreen" Icon="/icon.png">
     <Grid>
+		<Grid.RowDefinitions>
+			<RowDefinition Height ="auto"></RowDefinition>
+			<RowDefinition Height ="*"></RowDefinition>
+		</Grid.RowDefinitions>
 
+		<TextBlock x:Name="Score"
+		   Text="Score 0"
+		   HorizontalAlignment="Right"
+		   VerticalAlignment="Center"
+		   FontSize="24"
+		   Margin="16"></TextBlock>
     </Grid>
 </Window>

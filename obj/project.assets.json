@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\KevFR\\source\\repos\\PB95 Worm\\PB95 Worm\\PB95 Worm.csproj",
+      "projectUniqueName": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\PB95 Worm.csproj",
       "projectName": "PB95 Worm",
-      "projectPath": "C:\\Users\\KevFR\\source\\repos\\PB95 Worm\\PB95 Worm\\PB95 Worm.csproj",
+      "projectPath": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\PB95 Worm.csproj",
       "packagesPath": "C:\\Users\\KevFR\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\KevFR\\source\\repos\\PB95 Worm\\PB95 Worm\\obj\\",
+      "outputPath": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\KevFR\\AppData\\Roaming\\NuGet\\NuGet.Config",
