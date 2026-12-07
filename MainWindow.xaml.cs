@@ -31,7 +31,7 @@ namespace PB95_Worm
             InitializeComponent();
             gridImages = SetupGrid();
             gameState = new GameState(rows, cols);
-            _ = GameLoop()
+            _ = GameLoop();
         }
 
         private void Window_Loaded(object sender, RoutedEventArgs e)
@@ -86,13 +86,17 @@ namespace PB95_Worm
                 {
                     Image image = new Image
                     {
-                        Source = Images.Empty
+                        Source = Images.Empty,
+                        Stretch = Stretch.Fill,
+                        HorizontalAlignment = HorizontalAlignment.Stretch,
+                        VerticalAlignment = VerticalAlignment.Stretch
                     };
 
                     images[r, c] = image;
                     GameGrid.Children.Add(image);
                 }
             }
+
             return images;
         }
 

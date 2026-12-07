@@ -24,20 +24,21 @@
 		   FontSize="24"
 		   Margin="16"></TextBlock>
 
-        <Border x:Name="GridBorder"
-                Grid.Row="1"
-                BorderBrush="Red"
-                HorizontalAlignment="Center"
-                VerticalAlignment="Center"
-                RenderOptions.EdgeMode="Aliased"
-                BorderThickness="1.5">
+       <Border x:Name="GridBorder"
+        Grid.Row="1"
+        BorderBrush="Red"
+        HorizontalAlignment="Center"
+        VerticalAlignment="Center"
+        RenderOptions.EdgeMode="Aliased"
+        BorderThickness="1.5">
+
             <UniformGrid x:Name="GameGrid"
-                         Width="400"
-                         Height="400"
-                         Background="{StaticResource BackgroundColor}"
-                         SnapsToDevicePixels="True"
-                         RenderOptions.BitmapScalingMode="HighQuality">
+                 Width="400"
+                 Height="400"
+                 Background="black"
+                 SnapsToDevicePixels="True"
+                 RenderOptions.BitmapScalingMode="HighQuality">
             </UniformGrid>
-        </Border>
+</Border>
     </Grid>
 </Window>
