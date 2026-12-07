@@ -10,6 +10,12 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Assets\Art\Body.png" />
+    <None Remove="Assets\Art\DeadBody.png" />
+    <None Remove="Assets\Art\DeadHead.png" />
+    <None Remove="Assets\Art\empty.png" />
+    <None Remove="Assets\Art\Food.png" />
+    <None Remove="Assets\Art\Head.png" />
     <None Remove="icon.png" />
   </ItemGroup>
 
@@ -18,6 +24,22 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="Assets\Art\Body.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\DeadBody.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\DeadHead.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\empty.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\Food.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\Head.png" />
     <Resource Include="icon.png" />
   </ItemGroup>
 

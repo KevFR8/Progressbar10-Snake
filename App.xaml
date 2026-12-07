@@ -5,9 +5,9 @@
              StartupUri="MainWindow.xaml">
     <Application.Resources>
         <SolidColorBrush x:Key="BackgroundColor">#EBEBEB</SolidColorBrush>
-		
         <SolidColorBrush x:Key="TextColor">#1A1A1A</SolidColorBrush>
         <FontFamily x:Key="MainFont">"/assets/fonts/#roboto-regular"</FontFamily>
-        <ImageBrush x:Key="GridLineImage" ImageSource="/assets/art/Empty.png" Stretch="Fill"></ImageBrush>
+        <ImageBrush x:Key="GridLineImage" ImageSource="/assets/Art/empty.png" Stretch="Fill"></ImageBrush>
     </Application.Resources>
 </Application>
+

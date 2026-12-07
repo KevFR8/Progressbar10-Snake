@@ -18,7 +18,7 @@ namespace PB95_Worm
 
         private static ImageSource LoadImage(string fileName)
         {
-            return new BitmapImage(new Uri($"assets/art/{fileName}", UriKind.Relative));
+            return new BitmapImage(new Uri($"assets/Art/{fileName}", UriKind.Relative));
         }
     }
 }
