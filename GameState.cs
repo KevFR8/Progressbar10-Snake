@@ -11,7 +11,7 @@ namespace PB95_Worm
         public GridValue[,] Grid { get; }
         public Direction Dir { get; private set; }
         public int Score { get; private set; }
-        public int GameOver { get; private set; }
+        public bool GameOver { get; private set; }
 
         private readonly LinkedList<Position> wormPositions = new LinkedList<Position>();
         private readonly Random random = new Random();
@@ -125,7 +125,7 @@ namespace PB95_Worm
 
             if (hit == GridValue.Outside || hit == GridValue.Worm)
             {
-                GameOver = 1;
+                GameOver = true;
             }
             else if (hit == GridValue.Empty)
             {

@@ -5,20 +5,39 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:PB95_Worm"
         mc:Ignorable="d"
-        Title="Progressbar 10 Snake" Height="640" Width="512"
+        Title="Progressbar 10 Snake" Height="500" Width="800"
         Background="{StaticResource BackgroundColor}"
-        WindowStartupLocation="CenterScreen" Icon="/icon.png">
+        WindowStartupLocation="CenterScreen" Icon="/icon.png"
+        Loaded="Window_Loaded"
+        KeyDown="Window_KeyDown"
+        >
     <Grid>
 		<Grid.RowDefinitions>
 			<RowDefinition Height ="auto"></RowDefinition>
 			<RowDefinition Height ="*"></RowDefinition>
 		</Grid.RowDefinitions>
 
-		<TextBlock x:Name="Score"
+        <TextBlock x:Name="Score"
 		   Text="Score 0"
 		   HorizontalAlignment="Right"
 		   VerticalAlignment="Center"
 		   FontSize="24"
 		   Margin="16"></TextBlock>
+
+        <Border x:Name="GridBorder"
+                Grid.Row="1"
+                BorderBrush="Red"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"
+                RenderOptions.EdgeMode="Aliased"
+                BorderThickness="1.5">
+            <UniformGrid x:Name="GameGrid"
+                         Width="400"
+                         Height="400"
+                         Background="{StaticResource BackgroundColor}"
+                         SnapsToDevicePixels="True"
+                         RenderOptions.BitmapScalingMode="HighQuality">
+            </UniformGrid>
+        </Border>
     </Grid>
 </Window>
