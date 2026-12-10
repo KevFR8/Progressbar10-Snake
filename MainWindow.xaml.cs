@@ -21,7 +21,7 @@ namespace PB95_Worm
         };
 
 
-        private readonly int rows = 15, cols = 15;
+        private readonly int rows = 8, cols = 13;
         private readonly Image[,] gridImages;
         private GameState gameState;
 
@@ -103,7 +103,7 @@ namespace PB95_Worm
         private void Draw()
         {
             DrawGrid();
-            ScoreText.Text = $"SCORE {gameState.Score}";
+            ScoreText.Text = $"Score {gameState.Score}";
         }
 
         private void DrawGrid()

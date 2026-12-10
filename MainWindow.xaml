@@ -6,8 +6,8 @@
         xmlns:local="clr-namespace:PB95_Worm"
         mc:Ignorable="d"
         Title="Progressbar 10 Snake"
-        Width="860"
-        Height="600"
+        Width="848"
+        Height="555"
         MinWidth="300"
         MinHeight="300"
         Background="{StaticResource BackgroundColor}"
@@ -22,13 +22,23 @@
                 <RowDefinition Height="*"/>
             </Grid.RowDefinitions>
 
-            <!-- Texte Zone-->
+            <!-- Zone de texte -->
             <Border Grid.Row="0"
-            BorderBrush="Black"
-            BorderThickness="2"
+            BorderBrush="#999999"
+            Background="#EBEBEB"
+            BorderThickness="1"
+            CornerRadius="1"
             Padding="12,4"
             HorizontalAlignment="Right"
             Margin="0,0,0,8">
+                <Border.Effect>
+                    <DropShadowEffect
+                        Color="Black"
+                        BlurRadius="2"
+                        Opacity="0.25"
+                        ShadowDepth="0">
+                    </DropShadowEffect>
+                </Border.Effect>    
                 <TextBlock x:Name="ScoreText"
                    Text="Score 0"
                    HorizontalAlignment="Center"
@@ -38,20 +48,17 @@
 
             <!-- Grid-->
             <Border x:Name="GridBorder"
-                Grid.Row="1"
-                BorderBrush="Red"
-                HorizontalAlignment="Center"
-                VerticalAlignment="Center"
-                RenderOptions.EdgeMode="Aliased"
-                Background="{StaticResource GridLineImage}"
-                BorderThickness="1"
-                Padding="12.4"
-                Margin="20,0,20,20">
+        Grid.Row="1"
+        BorderBrush="#B3B3B3"
+        Background="#EBEBEB"            
+        BorderThickness="2"
+        HorizontalAlignment="Center"
+        VerticalAlignment="Center">
                 <UniformGrid x:Name="GameGrid"
-                     Width="480"
-                     Height="450"
-                     SnapsToDevicePixels="True"
-                     RenderOptions.BitmapScalingMode="HighQuality"/>
+                 Width="832"
+                 Height="448"
+                 SnapsToDevicePixels="True"
+                 RenderOptions.BitmapScalingMode="HighQuality"/>
             </Border>
         </Grid>
     </Viewbox>
