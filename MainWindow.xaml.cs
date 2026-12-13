@@ -115,7 +115,7 @@ namespace PB95_Worm
                     {
                         Source = Images.Empty,
                         RenderTransformOrigin = new Point(0.5, 0.5),
-                        Stretch = Stretch.Fill,
+                        Stretch = Stretch.Uniform,
                         HorizontalAlignment = HorizontalAlignment.Stretch,
                         VerticalAlignment = VerticalAlignment.Stretch
                     };
