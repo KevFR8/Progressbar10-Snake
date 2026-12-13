@@ -12,7 +12,7 @@ namespace PB95_Worm
         public Direction Dir { get; private set; } // Variable pour la direction
         public int Score { get; private set; } // Variable pour le score
         public bool GameOver { get; private set; }
-        public int SnakeSpeed { get; private set; } = 300; // Variable pour la vitesse du serpent
+        public int SnakeSpeed { get; private set; } = 200; // Variable pour la vitesse du serpent
 
         private readonly LinkedList<Direction> dirChanges = new LinkedList<Direction>();
         private readonly LinkedList<Position> wormPositions = new LinkedList<Position>();

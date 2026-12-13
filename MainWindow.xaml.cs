@@ -41,14 +41,17 @@ namespace PB95_Worm
             InitializeComponent();
             gridImages = SetupGrid();
             gameState = new GameState(rows, cols);
-            _ = GameLoop();
         }
 
         private async Task RunGame()
         {
+
+            gameState = new GameState(rows, cols);
+
             Draw();
             Overlay.Visibility = Visibility.Hidden;
             await GameLoop();
+            await ShowGameOver();
         }
 
         private async void Window_PreviewKeyDown(object sender, KeyEventArgs e)
@@ -58,12 +61,12 @@ namespace PB95_Worm
                 e.Handled = true;
             }
 
-            if (!gameRunning)
-            {
-                gameRunning = true;
-                await RunGame();
-                gameRunning = false;
-            }
+                if (!gameRunning)
+                {
+                    gameRunning = true;
+                    await RunGame();
+                    gameRunning = false;
+                }
         }
 
         private async void Window_KeyDown(object sender, KeyEventArgs e)
@@ -170,6 +173,12 @@ namespace PB95_Worm
                 await Task.Delay(50);
 
             }
+        }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            Window Themes = new Themes();
+            Themes.Show();
         }
 
         private async Task ShowGameOver()

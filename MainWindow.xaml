@@ -21,7 +21,7 @@
                 <RowDefinition Height="Auto"/>
                 <RowDefinition Height="*"/>
             </Grid.RowDefinitions>
-            
+
             <!-- Zone de texte -->
             <Border Grid.Row="0"
             BorderBrush="#999999"
@@ -55,8 +55,8 @@
         HorizontalAlignment="Center"
         VerticalAlignment="Center">
                 <UniformGrid x:Name="GameGrid"
-                 Width="836"
-                 Height="528"
+                 Width="760"
+                 Height="480"
                  SnapsToDevicePixels="True"
                  RenderOptions.BitmapScalingMode="HighQuality"/>
             </Border>
@@ -78,6 +78,7 @@
                           TextWrapping="Wrap" FontWeight="Bold" FontFamily="Roboto">
                 </TextBlock>
             </Border>
+            <Button Content="Themes" HorizontalAlignment="Left" VerticalAlignment="Center" Click="Button_Click" Height="37" Width="119" FontFamily="Roboto"/>
         </Grid>
     </Viewbox>
 </Window>
