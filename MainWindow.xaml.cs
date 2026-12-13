@@ -21,10 +21,20 @@ namespace PB95_Worm
         };
 
 
-        private readonly int rows = 8, cols = 13;
+        private readonly int rows = 12, cols = 19;
         private readonly Image[,] gridImages;
         private GameState gameState;
+        private bool gameRunning;
 
+        private readonly Dictionary<Direction, int> dirRotation = new()
+        {
+
+            { Direction.Up, 0 },
+            { Direction.Down, 180 },
+            { Direction.Right, 90 },
+            { Direction.Left, 270 }
+
+        };
 
         public MainWindow()
         {
@@ -34,9 +44,26 @@ namespace PB95_Worm
             _ = GameLoop();
         }
 
-        private void Window_Loaded(object sender, RoutedEventArgs e)
+        private async Task RunGame()
         {
             Draw();
+            Overlay.Visibility = Visibility.Hidden;
+            await GameLoop();
+        }
+
+        private async void Window_PreviewKeyDown(object sender, KeyEventArgs e)
+        {
+            if (Overlay.Visibility == Visibility.Visible)
+            {
+                e.Handled = true;
+            }
+
+            if (!gameRunning)
+            {
+                gameRunning = true;
+                await RunGame();
+                gameRunning = false;
+            }
         }
 
         private async void Window_KeyDown(object sender, KeyEventArgs e)
@@ -67,7 +94,7 @@ namespace PB95_Worm
         {
             while (!gameState.GameOver)
             {
-                await Task.Delay(100);
+                await Task.Delay(gameState.SnakeSpeed);
                 gameState.Move();
                 Draw();
             }
@@ -87,6 +114,7 @@ namespace PB95_Worm
                     Image image = new Image
                     {
                         Source = Images.Empty,
+                        RenderTransformOrigin = new Point(0.5, 0.5),
                         Stretch = Stretch.Fill,
                         HorizontalAlignment = HorizontalAlignment.Stretch,
                         VerticalAlignment = VerticalAlignment.Stretch
@@ -103,6 +131,7 @@ namespace PB95_Worm
         private void Draw()
         {
             DrawGrid();
+            DrawSnakeHead();
             ScoreText.Text = $"Score {gameState.Score}";
         }
 
@@ -114,8 +143,41 @@ namespace PB95_Worm
                 {
                     GridValue gridVal = gameState.Grid[r, c];
                     gridImages[r, c].Source = gridValToImage[gridVal];
+                    gridImages[r, c].RenderTransform = Transform.Identity;
                 }
             }
+        }
+        
+        private void DrawSnakeHead()
+        {
+            Position headPos = gameState.HeadPosition();
+            Image image = gridImages[headPos.Row, headPos.Col];
+            image.Source = Images.Head;
+
+            int rotation = dirRotation[gameState.Dir];
+            image.RenderTransform = new RotateTransform(rotation);
+        }
+
+        private async Task DrawDeadSnake()
+        {
+            List<Position> positions = new List<Position>(gameState.WormPositions());
+
+            for (int i = 0; i < positions.Count; i++)
+            {
+                Position pos = positions[i];
+                ImageSource source = (i == 0) ? Images.DeadHead : Images.DeadBody;
+                gridImages[pos.Row, pos.Col].Source = source;
+                await Task.Delay(50);
+
+            }
+        }
+
+        private async Task ShowGameOver()
+        {
+            await DrawDeadSnake();
+            await Task.Delay(1000);
+            Overlay.Visibility = Visibility.Visible;
+            OverlayText.Text = "PRESS ANY KEY TO START";
         }
     }
 }

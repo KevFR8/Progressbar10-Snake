@@ -6,16 +6,18 @@ namespace PB95_Worm
 {
     internal class GameState
     {
-        public int Rows { get; }
-        public int Cols { get; }
-        public GridValue[,] Grid { get; }
-        public Direction Dir { get; private set; }
-        public int Score { get; private set; }
+        public int Rows { get; } // Variable pour les lignes
+        public int Cols { get; } // Variable pour les colonnes
+        public GridValue[,] Grid { get; } 
+        public Direction Dir { get; private set; } // Variable pour la direction
+        public int Score { get; private set; } // Variable pour le score
         public bool GameOver { get; private set; }
+        public int SnakeSpeed { get; private set; } = 300; // Variable pour la vitesse du serpent
 
         private readonly LinkedList<Direction> dirChanges = new LinkedList<Direction>();
         private readonly LinkedList<Position> wormPositions = new LinkedList<Position>();
         private readonly Random random = new Random();
+
 
         public GameState(int rows, int cols)
         {
@@ -25,6 +27,7 @@ namespace PB95_Worm
             Dir = Direction.Right;
 
             AddWorm();
+            AddFood();
         }
 
         private void AddWorm()
@@ -63,6 +66,12 @@ namespace PB95_Worm
 
             Position pos = empty[random.Next(empty.Count)];
             Grid[pos.Row, pos.Col] = GridValue.Food;
+        }
+
+
+        public void ChangeSnakeSpeed(int SPEED)
+        {
+            SnakeSpeed = SPEED;
         }
 
         public Position HeadPosition()
