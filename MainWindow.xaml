@@ -50,7 +50,7 @@
             <Border x:Name="GridBorder"
         Grid.Row="1"
         BorderBrush="#B3B3B3"
-        Background="#EBEBEB"            
+        Background="{DynamicResource GridBackground}"            
         BorderThickness="2"
         HorizontalAlignment="Center"
         VerticalAlignment="Center">

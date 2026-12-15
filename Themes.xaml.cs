@@ -77,8 +77,9 @@ namespace PB95_Worm
             if (ChkDefault.IsChecked == true)
             {
                 selectedTheme = 1;
-                targetColor = (Color)ColorConverter.ConvertFromString("#EBEBEB");
+                targetColor = (Color)ColorConverter.ConvertFromString("#FFFFFF");
                 Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#EBEBEB"));
+                Application.Current.Resources["GridBackground"] = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#EBEBEB"));
             }
 
             else if (Noir.IsChecked == true)
@@ -86,12 +87,14 @@ namespace PB95_Worm
                 selectedTheme = 2;
                 targetColor = (Color)ColorConverter.ConvertFromString("#323232");
                 Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#323232"));
+                Application.Current.Resources["GridBackground"] = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#8A8A8A"));
             }
             else if (Blue.IsChecked == true)
             {
                 selectedTheme = 3;
                 targetColor = (Color)ColorConverter.ConvertFromString("#009ADD");
-                Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#009ADD"));
+                Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#009ADD")); 
+                Application.Current.Resources["GridBackground"] = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#D4D4D4"));
 
             }
             else if (Light.IsChecked == true)
@@ -99,12 +102,14 @@ namespace PB95_Worm
                 selectedTheme = 4;
                 targetColor = (Color)ColorConverter.ConvertFromString("#E0EFF6");
                 Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#E0EFF6"));
+                Application.Current.Resources["GridBackground"] = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#FFFFFF"));
             }
             else if (Classic.IsChecked == true) 
             {
                 selectedTheme = 5;
                 targetColor = (Color)ColorConverter.ConvertFromString("#D9D5CC");
                 Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#D9D5CC"));
+                Application.Current.Resources["GridBackground"] = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#D9D5CC"));
             }
 
             Images.CurrentTheme = selectedTheme;

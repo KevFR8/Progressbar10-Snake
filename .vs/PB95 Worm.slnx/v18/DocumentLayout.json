@@ -3,10 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|c:\\users\\kevfr\\documents\\github\\progressbar10-snake\\images.cs||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|solutionrelative:images.cs||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|c:\\users\\kevfr\\documents\\github\\progressbar10-snake\\themes.xaml.cs||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|solutionrelative:themes.xaml.cs||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
@@ -15,12 +11,16 @@
       "RelativeMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|solutionrelative:mainwindow.xaml.cs||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|c:\\users\\kevfr\\documents\\github\\progressbar10-snake\\themes.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|solutionrelative:themes.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|c:\\users\\kevfr\\documents\\github\\progressbar10-snake\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|c:\\users\\kevfr\\documents\\github\\progressbar10-snake\\themes.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|solutionrelative:themes.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|c:\\users\\kevfr\\documents\\github\\progressbar10-snake\\images.cs||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|solutionrelative:images.cs||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6A006228-F586-0D44-42FB-5CE424BF5C02}|PB95 Worm.csproj|c:\\users\\kevfr\\documents\\github\\progressbar10-snake\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
@@ -38,11 +38,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "MainWindow.xaml.cs",
               "DocumentMoniker": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
@@ -55,7 +55,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "Images.cs",
               "DocumentMoniker": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\Images.cs",
               "RelativeDocumentMoniker": "Images.cs",
@@ -68,7 +68,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Themes.xaml.cs",
               "DocumentMoniker": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\Themes.xaml.cs",
               "RelativeDocumentMoniker": "Themes.xaml.cs",
@@ -81,7 +81,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "Themes.xaml",
               "DocumentMoniker": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\Themes.xaml",
               "RelativeDocumentMoniker": "Themes.xaml",
@@ -89,6 +89,7 @@
               "RelativeToolTip": "Themes.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-13T21:44:40.73Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
@@ -114,6 +115,7 @@
               "RelativeToolTip": "GameState.cs",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-07T09:02:39.597Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {

@@ -8,7 +8,9 @@
         <SolidColorBrush x:Key="OverlayColor">#EBEBEB</SolidColorBrush>
         <SolidColorBrush x:Key="TextColor">#1A1A1A</SolidColorBrush>
         <FontFamily x:Key="MainFont">"/assets/fonts/#roboto-regular"</FontFamily>
-        <ImageBrush x:Key="GridLineImage" ImageSource="/assets/Art/empty.png" Stretch="Fill"></ImageBrush>
+        <SolidColorBrush x:Key="GridBackground">#EBEBEB</SolidColorBrush>
+        
+        
     </Application.Resources>
 </Application>
 
