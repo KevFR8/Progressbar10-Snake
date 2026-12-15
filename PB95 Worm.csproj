@@ -16,6 +16,11 @@
     <None Remove="Assets\Art\empty.png" />
     <None Remove="Assets\Art\Food.png" />
     <None Remove="Assets\Art\Head.png" />
+    <None Remove="Assets\themes\PreBlue.png" />
+    <None Remove="Assets\themes\PreClassic.png" />
+    <None Remove="Assets\themes\PreDefault.png" />
+    <None Remove="Assets\themes\PreLight.png" />
+    <None Remove="Assets\themes\PreNoir.png" />
     <None Remove="icon.png" />
   </ItemGroup>
 
@@ -40,6 +45,21 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Assets\Art\Head.png" />
+    <Resource Include="Assets\themes\PreBlue.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\themes\PreClassic.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\themes\PreDefault.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\themes\PreLight.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\themes\PreNoir.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
     <Resource Include="icon.png" />
   </ItemGroup>
 
