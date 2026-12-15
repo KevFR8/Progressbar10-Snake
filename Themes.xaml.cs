@@ -70,35 +70,44 @@ namespace PB95_Worm
         private void Button_Click(object sender, RoutedEventArgs e)
         {
 
+            int selectedTheme = 1;
+
             Color? targetColor = null;
 
             if (ChkDefault.IsChecked == true)
             {
+                selectedTheme = 1;
                 targetColor = (Color)ColorConverter.ConvertFromString("#EBEBEB");
                 Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#EBEBEB"));
             }
 
             else if (Noir.IsChecked == true)
             {
+                selectedTheme = 2;
                 targetColor = (Color)ColorConverter.ConvertFromString("#323232");
                 Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#323232"));
             }
             else if (Blue.IsChecked == true)
             {
+                selectedTheme = 3;
                 targetColor = (Color)ColorConverter.ConvertFromString("#009ADD");
                 Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#009ADD"));
 
             }
             else if (Light.IsChecked == true)
             {
+                selectedTheme = 4;
                 targetColor = (Color)ColorConverter.ConvertFromString("#E0EFF6");
                 Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#E0EFF6"));
             }
             else if (Classic.IsChecked == true) 
             {
+                selectedTheme = 5;
                 targetColor = (Color)ColorConverter.ConvertFromString("#D9D5CC");
                 Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#D9D5CC"));
             }
+
+            Images.CurrentTheme = selectedTheme;
 
             // Conversion vers MainWindow.xaml
 
@@ -108,7 +117,9 @@ namespace PB95_Worm
                 if (Application.Current.MainWindow is MainWindow mainWindow)
                 {
                     mainWindow.Background = newBackground;
-                };
+                    mainWindow.InvalidateVisual();
+                }
+                ;
             }
         }
     }

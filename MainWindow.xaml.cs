@@ -13,13 +13,7 @@ namespace PB95_Worm
     public partial class MainWindow : Window
     {
 
-        private readonly Dictionary<GridValue, ImageSource> gridValToImage = new()
-        {
-            { GridValue.Empty, Images.Empty },
-            { GridValue.Worm, Images.Body },
-            { GridValue.Food, Images.Food }
-        };
-
+        private readonly Dictionary<GridValue, ImageSource> gridValToImage = new();
 
         private readonly int rows = 12, cols = 19;
         private readonly Image[,] gridImages;
@@ -39,9 +33,29 @@ namespace PB95_Worm
         public MainWindow()
         {
             InitializeComponent();
+
+            Images.ThemeChanged += OnThemeChanged;
+
+            UpdateImageDictionary();
+
             gridImages = SetupGrid();
             gameState = new GameState(rows, cols);
         }
+
+        private void OnThemeChanged()
+        {
+            UpdateImageDictionary();
+            Draw(); 
+        }
+
+        private void UpdateImageDictionary()
+        {
+            gridValToImage[GridValue.Empty] = Images.Empty;
+            gridValToImage[GridValue.Worm] = Images.Body;
+            gridValToImage[GridValue.Food] = Images.Food;
+        }
+
+
 
         private async Task RunGame()
         {

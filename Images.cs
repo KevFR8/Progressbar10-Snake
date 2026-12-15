@@ -9,16 +9,63 @@ namespace PB95_Worm
     public static class Images
     {
 
-        public readonly static ImageSource Empty = LoadImage("Empty.png");
-        public readonly static ImageSource Body = LoadImage("Body.png");
-        public readonly static ImageSource Head = LoadImage("Head.png");
-        public readonly static ImageSource Food = LoadImage("Food.png");
-        public readonly static ImageSource DeadBody = LoadImage("DeadBody.png");
-        public readonly static ImageSource DeadHead = LoadImage("DeadHead.png");
+        private static int _currentTheme = 1;
+
+        public static event Action? ThemeChanged;
+
+        public static int CurrentTheme
+        {
+            get => _currentTheme;
+            set
+            {
+                if (value < 1 || value > 5)
+                    return;
+
+                _currentTheme = value;
+                ReloadAllImages();
+            }
+        }
+
+        public static ImageSource Empty { get; private set; }
+        public static ImageSource Body { get; private set; }
+        public static ImageSource Head { get; private set; }
+        public static ImageSource Food { get; private set; }
+        public static ImageSource DeadBody { get; private set; }
+        public static ImageSource DeadHead { get; private set; }
+
+        static Images()
+        {
+            LoadAllImages();
+        }
+
+        public static void ReloadAllImages()
+        {
+            LoadAllImages();
+            ThemeChanged?.Invoke();
+        }
+
+        private static void LoadAllImages()
+        {
+            Empty = LoadImage("Empty.png");
+            Body = LoadImage("Body.png");
+            Head = LoadImage("Head.png");
+            Food = LoadImage("Food.png");
+            DeadBody = LoadImage("DeadBody.png");
+            DeadHead = LoadImage("DeadHead.png");
+        }
 
         private static ImageSource LoadImage(string fileName)
         {
-            return new BitmapImage(new Uri($"assets/Art/{fileName}", UriKind.Relative));
+            string path = $"pack://application:,,,/assets/Art/themes{_currentTheme}/{fileName}";
+
+            var bitmap = new BitmapImage();
+            bitmap.BeginInit();
+            bitmap.UriSource = new Uri(path, UriKind.Absolute);
+            bitmap.CacheOption = BitmapCacheOption.OnLoad;
+            bitmap.EndInit();
+            bitmap.Freeze();
+
+            return bitmap;
         }
     }
 }
