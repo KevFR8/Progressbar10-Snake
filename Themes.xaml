@@ -19,12 +19,12 @@
        Margin="96,16,0,0"
        Stretch="Uniform"/>
 
-        <RadioButton x:Name="ChkDefault" Content="Default" HorizontalAlignment="Left" Margin="34,188,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="24" IsChecked="True"/>
-        <RadioButton x:Name="Noir" Content="Noir" HorizontalAlignment="Left" Margin="34,248,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="24"/>
-        <RadioButton x:Name="Blue" Content="Blue" HorizontalAlignment="Left" Margin="34,308,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="24"/>
-        <RadioButton x:Name="Light" Content="Light" HorizontalAlignment="Left" Margin="34,368,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="24"/>
-        <RadioButton x:Name="Classic" Content="Classic" HorizontalAlignment="Left" Margin="34,428,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="24"/>
-        <Button Content="Apply" HorizontalAlignment="Center" Margin="0,480,0,0" VerticalAlignment="Top" Width="226" Height="35" Click="Button_Click" RenderTransformOrigin="0.5,0.5">
+        <RadioButton x:Name="ChkDefault" Content="Default" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,188,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18" IsChecked="True"/>
+        <RadioButton x:Name="Noir" Content="Noir" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,248,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18"/>
+        <RadioButton x:Name="Blue" Content="Blue" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,308,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18"/>
+        <RadioButton x:Name="Light" Content="Light" HorizontalAlignment="Left"  VerticalContentAlignment="Center" Margin="34,368,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18"/>
+        <RadioButton x:Name="Classic" Content="Classic" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,428,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18"/>
+        <Button x:Name="ConfirmBtn" Content="Apply" HorizontalAlignment="Center" Margin="0,480,0,0" VerticalAlignment="Top" Width="226" Height="35" Click="Button_Click" RenderTransformOrigin="0.5,0.5">
             <Button.RenderTransform>
                 <TransformGroup>
                     <ScaleTransform/>

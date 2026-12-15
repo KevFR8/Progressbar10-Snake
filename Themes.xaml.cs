@@ -16,6 +16,7 @@ namespace PB95_Worm
     /// <summary>
     /// Interaction logic for Themes.xaml
     /// </summary>
+
     public partial class Themes : Window
     {
         public Themes()
@@ -32,6 +33,8 @@ namespace PB95_Worm
         {
             UpdatePreview();
         }
+
+        // Prévisualisation des thèmes
 
         private void UpdatePreview()
         {
@@ -62,9 +65,51 @@ namespace PB95_Worm
             ThemesPreview.Source = new BitmapImage(uri);
         }
 
+        // Appliquer le thème 
+
         private void Button_Click(object sender, RoutedEventArgs e)
         {
 
+            Color? targetColor = null;
+
+            if (ChkDefault.IsChecked == true)
+            {
+                targetColor = (Color)ColorConverter.ConvertFromString("#EBEBEB");
+                Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#EBEBEB"));
+            }
+
+            else if (Noir.IsChecked == true)
+            {
+                targetColor = (Color)ColorConverter.ConvertFromString("#323232");
+                Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#323232"));
+            }
+            else if (Blue.IsChecked == true)
+            {
+                targetColor = (Color)ColorConverter.ConvertFromString("#009ADD");
+                Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#009ADD"));
+
+            }
+            else if (Light.IsChecked == true)
+            {
+                targetColor = (Color)ColorConverter.ConvertFromString("#E0EFF6");
+                Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#E0EFF6"));
+            }
+            else if (Classic.IsChecked == true) 
+            {
+                targetColor = (Color)ColorConverter.ConvertFromString("#D9D5CC");
+                Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#D9D5CC"));
+            }
+
+            // Conversion vers MainWindow.xaml
+
+            if (targetColor.HasValue) {
+                SolidColorBrush newBackground = new SolidColorBrush(targetColor.Value);
+
+                if (Application.Current.MainWindow is MainWindow mainWindow)
+                {
+                    mainWindow.Background = newBackground;
+                };
+            }
         }
     }
 }
