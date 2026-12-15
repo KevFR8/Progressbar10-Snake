@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PB95 Worm")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+feec80cac027203ac6d78692ddab9f51bc4c8d7e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6eb9fb262ccf5f649755b8cc89adccf73d604e5c")]
 [assembly: System.Reflection.AssemblyProductAttribute("PB95 Worm")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PB95 Worm")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

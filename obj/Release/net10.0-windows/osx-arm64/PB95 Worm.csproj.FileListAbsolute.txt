@@ -1,0 +1,25 @@
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\bin\Release\net10.0-windows\osx-arm64\PB95 Worm
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\bin\Release\net10.0-windows\osx-arm64\PB95 Worm.deps.json
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\bin\Release\net10.0-windows\osx-arm64\PB95 Worm.runtimeconfig.json
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\bin\Release\net10.0-windows\osx-arm64\PB95 Worm.dll
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\bin\Release\net10.0-windows\osx-arm64\PB95 Worm.pdb
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\MainWindow.g.cs
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\Themes.g.cs
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\App.g.cs
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\PB95 Worm_MarkupCompile.cache
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\PB95 Worm_MarkupCompile.lref
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\App.baml
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\MainWindow.baml
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\Themes.baml
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\PB95 Worm.g.resources
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\PB95 Worm.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\PB95 Worm.AssemblyInfoInputs.cache
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\PB95 Worm.AssemblyInfo.cs
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\PB95 Worm.csproj.CoreCompileInputs.cache
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\PB95 Worm.sourcelink.json
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\PB95 Worm.dll
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\refint\PB95 Worm.dll
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\PB95 Worm.pdb
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\PB95 Worm.genruntimeconfig.cache
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\ref\PB95 Worm.dll
+C:\Users\KevFR\Documents\GitHub\Progressbar10-Snake\obj\Release\net10.0-windows\osx-arm64\PB95 Worm.csproj.Up2Date

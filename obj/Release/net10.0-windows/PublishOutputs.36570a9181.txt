@@ -1,0 +1,5 @@
+C:\Users\KevFR\Desktop\TEST\PB95 Worm.exe
+C:\Users\KevFR\Desktop\TEST\PB95 Worm.dll
+C:\Users\KevFR\Desktop\TEST\PB95 Worm.deps.json
+C:\Users\KevFR\Desktop\TEST\PB95 Worm.runtimeconfig.json
+C:\Users\KevFR\Desktop\TEST\PB95 Worm.pdb
