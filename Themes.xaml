@@ -10,20 +10,48 @@
         WindowStartupLocation="CenterScreen"
         Icon="/icon.png"
         Title="Themes" Height="580" Width="360">
+
+    <Window.Resources>
+        <Style x:Key="ThemedRadioButtonStyle" TargetType="RadioButton">
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="RadioButton">
+                        <StackPanel Orientation="Horizontal">
+                            <Image x:Name="RadioImage"
+                                   Width="20"
+                                   Height="20"
+                                   Source="{DynamicResource RadioBtnCheckedSource}"/>
+                            <ContentPresenter Margin="8,0,0,0"
+                                              VerticalAlignment="Center"/>
+                        </StackPanel>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="RadioImage"
+                                        Property="Source"
+                                        Value="{DynamicResource RadioBtnUnCheckedSource}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
     <Grid x:Name="ThemesGrid">
         <Image x:Name="ThemesPreview"
-       Width="164"
-       Height="164"
-       HorizontalAlignment="Left"
-       VerticalAlignment="Top"
-       Margin="96,16,0,0"
-       Stretch="Uniform"/>
+               Width="164"
+               Height="164"
+               HorizontalAlignment="Left"
+               VerticalAlignment="Top"
+               Margin="96,16,0,0"
+               Stretch="Uniform"/>
 
-        <RadioButton x:Name="ChkDefault" Content="Default" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,188,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18" IsChecked="True"/>
-        <RadioButton x:Name="Noir" Content="Noir" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,248,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18"/>
-        <RadioButton x:Name="Blue" Content="Blue" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,308,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18"/>
-        <RadioButton x:Name="Light" Content="Light" HorizontalAlignment="Left"  VerticalContentAlignment="Center" Margin="34,368,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18"/>
-        <RadioButton x:Name="Classic" Content="Classic" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,428,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18"/>
+        <RadioButton x:Name="ChkDefault" Content="Default" GroupName="ThemeSelector" Style="{StaticResource ThemedRadioButtonStyle}" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,188,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18" IsChecked="True"/>
+        <RadioButton x:Name="Noir" Content="Noir" GroupName="ThemeSelector" Style="{StaticResource ThemedRadioButtonStyle}" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,248,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18"/>
+        <RadioButton x:Name="Blue" Content="Blue" GroupName="ThemeSelector" Style="{StaticResource ThemedRadioButtonStyle}" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,308,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18"/>
+        <RadioButton x:Name="Light" Content="Light" GroupName="ThemeSelector" Style="{StaticResource ThemedRadioButtonStyle}" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,368,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18"/>
+        <RadioButton x:Name="Classic" Content="Classic" GroupName="ThemeSelector" Style="{StaticResource ThemedRadioButtonStyle}" HorizontalAlignment="Left" VerticalContentAlignment="Center" Margin="34,428,0,0" VerticalAlignment="Top" Checked="CheckBox_Checked" FontFamily="Roboto" FontSize="18"/>
+
         <Button x:Name="ConfirmBtn" Content="Apply" HorizontalAlignment="Center" Margin="0,480,0,0" VerticalAlignment="Top" Width="226" Height="35" Click="Button_Click" RenderTransformOrigin="0.5,0.5">
             <Button.RenderTransform>
                 <TransformGroup>
@@ -34,8 +62,5 @@
                 </TransformGroup>
             </Button.RenderTransform>
         </Button>
-
-
-
     </Grid>
 </Window>

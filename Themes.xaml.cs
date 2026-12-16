@@ -27,6 +27,8 @@ namespace PB95_Worm
         private void CheckBox_Checked(object sender, RoutedEventArgs e)
         {
             UpdatePreview();
+
+
         }
 
         private void CheckBox_Unchecked(object sender, RoutedEventArgs e)

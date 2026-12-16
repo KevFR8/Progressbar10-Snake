@@ -201,6 +201,7 @@ namespace PB95_Worm
             await Task.Delay(1000);
             Overlay.Visibility = Visibility.Visible;
             OverlayText.Text = "PRESS ANY KEY TO START";
+            OverlayTextBlock.Text = "This project is not affiliated with Spooky House Studios";
         }
     }
 }

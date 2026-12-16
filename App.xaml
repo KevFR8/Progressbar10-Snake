@@ -9,8 +9,8 @@
         <SolidColorBrush x:Key="TextColor">#1A1A1A</SolidColorBrush>
         <FontFamily x:Key="MainFont">"/assets/fonts/#roboto-regular"</FontFamily>
         <SolidColorBrush x:Key="GridBackground">#EBEBEB</SolidColorBrush>
-        
-        
+        <BitmapImage x:Key="RadioBtnCheckedSource" UriSource="pack://application:,,,/assets/Art/themes1/rbtn1.png" />
+        <BitmapImage x:Key="RadioBtnUnCheckedSource" UriSource="pack://application:,,,/assets/Art/themes1/rbtn2.png" />
     </Application.Resources>
 </Application>
 

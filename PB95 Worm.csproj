@@ -16,30 +16,40 @@
     <None Remove="Assets\Art\themes1\Empty.png" />
     <None Remove="Assets\Art\themes1\Food.png" />
     <None Remove="Assets\Art\themes1\Head.png" />
+    <None Remove="Assets\Art\themes1\rbtn1.png" />
+    <None Remove="Assets\Art\themes1\rbtn2.png" />
     <None Remove="Assets\Art\themes2\Body.png" />
     <None Remove="Assets\Art\themes2\DeadBody.png" />
     <None Remove="Assets\Art\themes2\DeadHead.png" />
     <None Remove="Assets\Art\themes2\Empty.png" />
     <None Remove="Assets\Art\themes2\Food.png" />
     <None Remove="Assets\Art\themes2\Head.png" />
+    <None Remove="Assets\Art\themes2\rbtn1.png" />
+    <None Remove="Assets\Art\themes2\rbtn2.png" />
     <None Remove="Assets\Art\themes3\Body.png" />
     <None Remove="Assets\Art\themes3\DeadBody.png" />
     <None Remove="Assets\Art\themes3\DeadHead.png" />
     <None Remove="Assets\Art\themes3\Empty.png" />
     <None Remove="Assets\Art\themes3\Food.png" />
     <None Remove="Assets\Art\themes3\Head.png" />
+    <None Remove="Assets\Art\themes3\rbtn1.png" />
+    <None Remove="Assets\Art\themes3\rbtn2.png" />
     <None Remove="Assets\Art\themes4\Body.png" />
     <None Remove="Assets\Art\themes4\DeadBody.png" />
     <None Remove="Assets\Art\themes4\DeadHead.png" />
     <None Remove="Assets\Art\themes4\Empty.png" />
     <None Remove="Assets\Art\themes4\Food.png" />
     <None Remove="Assets\Art\themes4\Head.png" />
+    <None Remove="Assets\Art\themes4\rbtn1.png" />
+    <None Remove="Assets\Art\themes4\rbtn2.png" />
     <None Remove="Assets\Art\themes5\Body.png" />
     <None Remove="Assets\Art\themes5\DeadBody.png" />
     <None Remove="Assets\Art\themes5\DeadHead.png" />
     <None Remove="Assets\Art\themes5\Empty.png" />
     <None Remove="Assets\Art\themes5\Food.png" />
     <None Remove="Assets\Art\themes5\Head.png" />
+    <None Remove="Assets\Art\themes5\rbtn1.png" />
+    <None Remove="Assets\Art\themes5\rbtn2.png" />
     <None Remove="Assets\themes\PreBlue.png" />
     <None Remove="Assets\themes\PreClassic.png" />
     <None Remove="Assets\themes\PreDefault.png" />
@@ -71,6 +81,12 @@
     <Resource Include="Assets\Art\themes1\Head.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
+    <Resource Include="Assets\Art\themes1\rbtn1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes1\rbtn2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
     <Resource Include="Assets\Art\themes2\Body.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
@@ -87,6 +103,12 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Assets\Art\themes2\Head.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\rbtn1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\rbtn2.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Assets\Art\themes3\Body.png">
@@ -107,6 +129,12 @@
     <Resource Include="Assets\Art\themes3\Head.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
+    <Resource Include="Assets\Art\themes3\rbtn1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\rbtn2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
     <Resource Include="Assets\Art\themes4\Body.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
@@ -125,6 +153,12 @@
     <Resource Include="Assets\Art\themes4\Head.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
+    <Resource Include="Assets\Art\themes4\rbtn1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\rbtn2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
     <Resource Include="Assets\Art\themes5\Body.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
@@ -141,6 +175,12 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Assets\Art\themes5\Head.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\rbtn1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\rbtn2.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Assets\themes\PreBlue.png">

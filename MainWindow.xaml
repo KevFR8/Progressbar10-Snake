@@ -1,4 +1,5 @@
-﻿<Window x:Class="PB95_Worm.MainWindow"
+﻿
+<Window x:Class="PB95_Worm.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
@@ -15,70 +16,102 @@
         Icon="/icon.png"
         PreviewKeyDown="Window_PreviewKeyDown"
         KeyDown="Window_KeyDown">
+
     <Viewbox>
         <Grid Margin="12">
+
             <Grid.RowDefinitions>
                 <RowDefinition Height="Auto"/>
                 <RowDefinition Height="*"/>
             </Grid.RowDefinitions>
 
-            <!-- Zone de texte -->
+            <!-- Score -->
             <Border Grid.Row="0"
-            BorderBrush="#999999"
-            Background="#EBEBEB"
-            BorderThickness="1"
-            CornerRadius="1"
-            Padding="12,4"
-            HorizontalAlignment="Right"
-            Margin="0,0,0,8">
+                    BorderBrush="#999999"
+                    Background="#EBEBEB"
+                    BorderThickness="1"
+                    CornerRadius="1"
+                    Padding="12,4"
+                    HorizontalAlignment="Right"
+                    Margin="0,0,0,8">
+
                 <Border.Effect>
                     <DropShadowEffect
                         Color="Black"
                         BlurRadius="2"
                         Opacity="0.25"
-                        ShadowDepth="0">
-                    </DropShadowEffect>
+                        ShadowDepth="0"/>
                 </Border.Effect>
+
                 <TextBlock x:Name="ScoreText"
-                   Text="Score 0"
-                   HorizontalAlignment="Center"
-                   VerticalAlignment="Center"
-                   FontSize="22"/>
+                           Text="Score 0"
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"
+                           FontSize="22"/>
             </Border>
 
-            <!-- Grid-->
+            <!-- Grid -->
             <Border x:Name="GridBorder"
-        Grid.Row="1"
-        BorderBrush="#B3B3B3"
-        Background="{DynamicResource GridBackground}"            
-        BorderThickness="2"
-        HorizontalAlignment="Center"
-        VerticalAlignment="Center">
+                    Grid.Row="1"
+                    BorderBrush="#B3B3B3"
+                    Background="{DynamicResource GridBackground}"
+                    BorderThickness="2"
+                    HorizontalAlignment="Center"
+                    VerticalAlignment="Center">
+
                 <UniformGrid x:Name="GameGrid"
-                 Width="760"
-                 Height="480"
-                 SnapsToDevicePixels="True"
-                 RenderOptions.BitmapScalingMode="HighQuality"/>
+                             Width="760"
+                             Height="480"
+                             SnapsToDevicePixels="True"
+                             RenderOptions.BitmapScalingMode="HighQuality"/>
             </Border>
 
+            <!-- Overlay -->
             <Border x:Name="Overlay"
                     Grid.Row="1"
                     Background="{StaticResource OverlayColor}"
                     Width="{Binding Path=ActualWidth, ElementName=GridBorder}"
                     Height="{Binding Path=ActualHeight, ElementName=GridBorder}"
                     Margin="{Binding Path=Margin, ElementName=GridBorder}"
-                    RenderOptions.EdgeMode="Aliased"
-                    >
+                    RenderOptions.EdgeMode="Aliased">
 
-                <TextBlock x:Name="OverlayText"
-                          Text="PRESS ANY KEY TO START"
-                          FontSize="44"
-                          HorizontalAlignment="Center"
-                          VerticalAlignment="Center"
-                          TextWrapping="Wrap" FontWeight="Bold" FontFamily="Roboto">
-                </TextBlock>
+                <Grid>
+
+                    <!-- Texte 1 -->
+                    <TextBlock x:Name="OverlayText"
+                               Text="PRESS ANY KEY TO START"
+                               FontSize="44"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Center"
+                               TextWrapping="Wrap"
+                               FontWeight="Bold"
+                               FontFamily="Roboto"/>
+
+                    <!-- Texte 2 -->
+                    <TextBlock x:Name="OverlayTextBlock"
+                               HorizontalAlignment="Center"
+                               VerticalAlignment="Bottom"
+                               Margin="12,0,12,12"
+                               FontSize="18"
+                               FontFamily="Roboto"
+                               Text="This project is not affiliated with Spooky House Studios"
+                               Foreground="#A75C5C5C"
+                               TextAlignment="Center"
+                               TextWrapping="Wrap"/>
+
+                </Grid>
             </Border>
-            <Button Content="Themes" HorizontalAlignment="Left" VerticalAlignment="Center" Click="Button_Click" Height="37" Width="119" FontFamily="Roboto"/>
+
+            <!-- Bouton Themes -->
+            <Button Content="Themes"
+                    HorizontalAlignment="Left"
+                    VerticalAlignment="Center"
+                    Click="Button_Click"
+                    Height="37"
+                    Width="119"
+                    FontFamily="Roboto"/>
+
         </Grid>
     </Viewbox>
+
 </Window>

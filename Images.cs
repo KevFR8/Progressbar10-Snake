@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Windows;
 using System.Collections.Generic;
 using System.Text;
 using System.Windows.Media;
@@ -32,6 +33,8 @@ namespace PB95_Worm
         public static ImageSource Food { get; private set; }
         public static ImageSource DeadBody { get; private set; }
         public static ImageSource DeadHead { get; private set; }
+        public static ImageSource RadioBtnChecked { get; private set; }
+        public static ImageSource RadioBtnUnChecked { get; private set; }
 
         static Images()
         {
@@ -52,6 +55,20 @@ namespace PB95_Worm
             Food = LoadImage("Food.png");
             DeadBody = LoadImage("DeadBody.png");
             DeadHead = LoadImage("DeadHead.png");
+            RadioBtnChecked= LoadImage("rbtn1.png");
+            RadioBtnUnChecked = LoadImage("rbtn2.png");
+
+            SyncResources();
+
+        }
+
+        private static void SyncResources()
+        {
+            if (Application.Current?.Resources == null)
+                return;
+
+            Application.Current.Resources["RadioBtnCheckedSource"] = RadioBtnChecked;
+            Application.Current.Resources["RadioBtnUnCheckedSource"] = RadioBtnUnChecked;
         }
 
         private static ImageSource LoadImage(string fileName)
@@ -67,5 +84,6 @@ namespace PB95_Worm
 
             return bitmap;
         }
+
     }
 }
