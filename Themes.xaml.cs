@@ -22,13 +22,32 @@ namespace PB95_Worm
         public Themes()
         {
             InitializeComponent();
+
+            switch(Images.CurrentTheme)
+            {
+                case 1:
+                    ChkDefault.IsChecked = true;
+                    break;
+                case 2:
+                    Noir.IsChecked = true;
+                    break;
+                case 3:
+                    Blue.IsChecked = true;
+                    break;
+                case 4:
+                    Light.IsChecked = true;
+                    break;
+                case 5:
+                    Classic.IsChecked = true;
+                    break;
+            }
+
+            UpdatePreview();
         }
 
         private void CheckBox_Checked(object sender, RoutedEventArgs e)
         {
             UpdatePreview();
-
-
         }
 
         private void CheckBox_Unchecked(object sender, RoutedEventArgs e)
@@ -118,15 +137,9 @@ namespace PB95_Worm
 
             // Conversion vers MainWindow.xaml
 
-            if (targetColor.HasValue) {
-                SolidColorBrush newBackground = new SolidColorBrush(targetColor.Value);
-
-                if (Application.Current.MainWindow is MainWindow mainWindow)
-                {
-                    mainWindow.Background = newBackground;
-                    mainWindow.InvalidateVisual();
-                }
-                ;
+            if (targetColor.HasValue && Application.Current.MainWindow is MainWindow mainWindow)
+            {
+                mainWindow.Background = new SolidColorBrush(targetColor.Value);
             }
         }
     }

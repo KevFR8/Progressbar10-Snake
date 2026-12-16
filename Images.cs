@@ -40,6 +40,7 @@ namespace PB95_Worm
         public static ImageSource RadioBtnUnChecked { get; private set; }
         public static ImageSource ThemesIconNormal { get; private set; }
         public static ImageSource ThemesIconPressed { get; private set; }
+        public static ImageSource ScoreBackground { get; private set; }
 
         static Images()
         {
@@ -64,6 +65,7 @@ namespace PB95_Worm
             RadioBtnUnChecked = LoadImage("rbtn2.png");
             ThemesIconNormal = LoadImage("thico1.png");
             ThemesIconPressed = LoadImage("thico2.png");
+            ScoreBackground = LoadImage("srbg.png");
 
             SyncResources();
 
@@ -78,6 +80,10 @@ namespace PB95_Worm
             Application.Current.Resources["RadioBtnUnCheckedSource"] = RadioBtnUnChecked;
             Application.Current.Resources["ThemesIconNormalSource"] = ThemesIconNormal;
             Application.Current.Resources["ThemesIconPressedSource"] = ThemesIconPressed;
+            Application.Current.Resources["ScoreBackground"] = new ImageBrush(ScoreBackground)
+            {
+                Stretch = Stretch.Uniform
+            };
         }
 
         private static ImageSource LoadImage(string fileName)
@@ -88,6 +94,7 @@ namespace PB95_Worm
             bitmap.BeginInit();
             bitmap.UriSource = new Uri(path, UriKind.Absolute);
             bitmap.CacheOption = BitmapCacheOption.OnLoad;
+            bitmap.CreateOptions = BitmapCreateOptions.IgnoreImageCache;
             bitmap.EndInit();
             bitmap.Freeze();
 

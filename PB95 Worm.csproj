@@ -18,6 +18,7 @@
     <None Remove="Assets\Art\themes1\Head.png" />
     <None Remove="Assets\Art\themes1\rbtn1.png" />
     <None Remove="Assets\Art\themes1\rbtn2.png" />
+    <None Remove="Assets\Art\themes1\srbg.png" />
     <None Remove="Assets\Art\themes1\thico1.png" />
     <None Remove="Assets\Art\themes1\thico2.png" />
     <None Remove="Assets\Art\themes2\Body.png" />
@@ -28,6 +29,7 @@
     <None Remove="Assets\Art\themes2\Head.png" />
     <None Remove="Assets\Art\themes2\rbtn1.png" />
     <None Remove="Assets\Art\themes2\rbtn2.png" />
+    <None Remove="Assets\Art\themes2\srbg.png" />
     <None Remove="Assets\Art\themes2\thico1.png" />
     <None Remove="Assets\Art\themes2\thico2.png" />
     <None Remove="Assets\Art\themes3\Body.png" />
@@ -38,6 +40,7 @@
     <None Remove="Assets\Art\themes3\Head.png" />
     <None Remove="Assets\Art\themes3\rbtn1.png" />
     <None Remove="Assets\Art\themes3\rbtn2.png" />
+    <None Remove="Assets\Art\themes3\srbg.png" />
     <None Remove="Assets\Art\themes3\thico1.png" />
     <None Remove="Assets\Art\themes3\thico2.png" />
     <None Remove="Assets\Art\themes4\Body.png" />
@@ -48,6 +51,7 @@
     <None Remove="Assets\Art\themes4\Head.png" />
     <None Remove="Assets\Art\themes4\rbtn1.png" />
     <None Remove="Assets\Art\themes4\rbtn2.png" />
+    <None Remove="Assets\Art\themes4\srbg.png" />
     <None Remove="Assets\Art\themes4\thico1.png" />
     <None Remove="Assets\Art\themes4\thico2.png" />
     <None Remove="Assets\Art\themes5\Body.png" />
@@ -58,6 +62,7 @@
     <None Remove="Assets\Art\themes5\Head.png" />
     <None Remove="Assets\Art\themes5\rbtn1.png" />
     <None Remove="Assets\Art\themes5\rbtn2.png" />
+    <None Remove="Assets\Art\themes5\srbg.png" />
     <None Remove="Assets\Art\themes5\thico1.png" />
     <None Remove="Assets\Art\themes5\thico2.png" />
     <None Remove="Assets\themes\PreBlue.png" />
@@ -97,6 +102,9 @@
     <Resource Include="Assets\Art\themes1\rbtn2.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
+    <Resource Include="Assets\Art\themes1\srbg.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
     <Resource Include="Assets\Art\themes1\thico1.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
@@ -125,6 +133,9 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Assets\Art\themes2\rbtn2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\srbg.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Assets\Art\themes2\thico1.png">
@@ -157,6 +168,9 @@
     <Resource Include="Assets\Art\themes3\rbtn2.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
+    <Resource Include="Assets\Art\themes3\srbg.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
     <Resource Include="Assets\Art\themes3\thico1.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
@@ -187,6 +201,9 @@
     <Resource Include="Assets\Art\themes4\rbtn2.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
+    <Resource Include="Assets\Art\themes4\srbg.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
     <Resource Include="Assets\Art\themes4\thico1.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
@@ -215,6 +232,9 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Assets\Art\themes5\rbtn2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\srbg.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="Assets\Art\themes5\thico1.png">

@@ -20,6 +20,8 @@ namespace PB95_Worm
         private GameState gameState;
         private bool gameRunning;
 
+        private Themes themesWindow;
+
         private readonly Dictionary<Direction, int> dirRotation = new()
         {
 
@@ -55,7 +57,10 @@ namespace PB95_Worm
             gridValToImage[GridValue.Food] = Images.Food;
         }
 
-
+        public void ApplyThemeBackground(Color color)
+        {
+            Background = new SolidColorBrush(color);
+        }
 
         private async Task RunGame()
         {
@@ -191,8 +196,24 @@ namespace PB95_Worm
 
         private void Button_Click(object sender, RoutedEventArgs e)
         {
-            Window Themes = new Themes();
-            Themes.Show();
+            if (themesWindow == null)
+            {
+                themesWindow = new Themes();
+
+                themesWindow.Closed += (s, args) =>
+                {
+                    themesWindow = null;
+                };
+
+                themesWindow.Show();
+            }
+            else
+            {
+                if (themesWindow.WindowState == WindowState.Minimized)
+                    themesWindow.WindowState = WindowState.Normal;
+
+                themesWindow.Activate();
+            }
         }
 
         private async Task ShowGameOver()
