@@ -1,5 +1,4 @@
-﻿
-<Window x:Class="PB95_Worm.MainWindow"
+﻿<Window x:Class="PB95_Worm.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
@@ -33,7 +32,7 @@
                     CornerRadius="1"
                     Padding="12,4"
                     HorizontalAlignment="Right"
-                    Margin="0,0,0,8">
+                    Margin="0,0,0,8" Width="98" Height="40">
 
                 <Border.Effect>
                     <DropShadowEffect
@@ -103,14 +102,26 @@
             </Border>
 
             <!-- Bouton Themes -->
-            <Button Content="Themes"
-                    HorizontalAlignment="Left"
-                    VerticalAlignment="Center"
-                    Click="Button_Click"
-                    Height="37"
-                    Width="119"
-                    FontFamily="Roboto"/>
-
+            <Button
+        HorizontalAlignment="Left"
+        VerticalAlignment="Center"
+        Click="Button_Click"
+        Height="44"
+        Width="44"
+        Padding="0"
+        BorderThickness="0"        
+        Background="Transparent">
+                <Button.Template>
+                    <ControlTemplate TargetType="Button">
+                        <Image x:Name="ThemesIcon" Source="{DynamicResource ThemesIconNormalSource}" Stretch="Uniform"/>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="ThemesIcon" Property="Source" Value="{DynamicResource ThemesIconPressedSource}"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Button.Template>
+            </Button>
         </Grid>
     </Viewbox>
 

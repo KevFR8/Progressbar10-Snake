@@ -33,8 +33,13 @@ namespace PB95_Worm
         public static ImageSource Food { get; private set; }
         public static ImageSource DeadBody { get; private set; }
         public static ImageSource DeadHead { get; private set; }
+
+        // UI THEMES
+
         public static ImageSource RadioBtnChecked { get; private set; }
         public static ImageSource RadioBtnUnChecked { get; private set; }
+        public static ImageSource ThemesIconNormal { get; private set; }
+        public static ImageSource ThemesIconPressed { get; private set; }
 
         static Images()
         {
@@ -57,6 +62,8 @@ namespace PB95_Worm
             DeadHead = LoadImage("DeadHead.png");
             RadioBtnChecked= LoadImage("rbtn1.png");
             RadioBtnUnChecked = LoadImage("rbtn2.png");
+            ThemesIconNormal = LoadImage("thico1.png");
+            ThemesIconPressed = LoadImage("thico2.png");
 
             SyncResources();
 
@@ -69,6 +76,8 @@ namespace PB95_Worm
 
             Application.Current.Resources["RadioBtnCheckedSource"] = RadioBtnChecked;
             Application.Current.Resources["RadioBtnUnCheckedSource"] = RadioBtnUnChecked;
+            Application.Current.Resources["ThemesIconNormalSource"] = ThemesIconNormal;
+            Application.Current.Resources["ThemesIconPressedSource"] = ThemesIconPressed;
         }
 
         private static ImageSource LoadImage(string fileName)
