@@ -43,7 +43,7 @@
                 <TextBlock x:Name="ScoreText"
                            HorizontalAlignment="Left"
                            VerticalAlignment="Top"
-                           FontSize="22" Width="96" Height="28" Margin="19,2,0,0"><Run Text="Score "/><Run Language="fr-fr" Text="0"/></TextBlock>
+                           FontSize="22" Width="91" Height="28" Margin="24,2,0,0"><Run Text="Score "/><Run Language="fr-fr" Text="0"/></TextBlock>
             </Border>
 
             <!-- Grid -->

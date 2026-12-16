@@ -27,18 +27,23 @@ namespace PB95_Worm
             {
                 case 1:
                     ChkDefault.IsChecked = true;
+                    Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#EBEBEB"));
                     break;
                 case 2:
                     Noir.IsChecked = true;
+                    Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#323232"));
                     break;
                 case 3:
                     Blue.IsChecked = true;
+                    Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#009ADD"));
                     break;
                 case 4:
                     Light.IsChecked = true;
+                    Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#E0EFF6"));
                     break;
                 case 5:
                     Classic.IsChecked = true;
+                    Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#D9D5CC"));
                     break;
             }
 
