@@ -14,4 +14,6 @@ You can find the tools I used for this fan game project:
 - An x86 or x64 processor
 - About 100 MB of available storage
 
+### Credits
+Based on the OttoBotCode's Snake game: https://www.youtube.com/watch?v=uzAXxFBbVoE
 
