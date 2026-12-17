@@ -6,7 +6,7 @@ https://store.steampowered.com/app/1304550/Progressbar95/?l=french&curator_clani
 
 #### Tools used for this project
 You can find the tools I used for this fan game project: 
-- Built in C# with WPF (.NET 10.0) 
+- Built with C# (WPF on .NET 10.0)
 - Graphics: Figma, Paint.NET
 
 #### System requierements 
