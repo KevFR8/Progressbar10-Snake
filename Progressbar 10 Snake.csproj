@@ -1,0 +1,296 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <RootNamespace>PB10_Snake</RootNamespace>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <PackageIcon>icon.png</PackageIcon>
+    <ApplicationIcon>icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\Art\themes1\Body.png" />
+    <None Remove="Assets\Art\themes1\crbtn.png" />
+    <None Remove="Assets\Art\themes1\DeadBody.png" />
+    <None Remove="Assets\Art\themes1\DeadHead.png" />
+    <None Remove="Assets\Art\themes1\Empty.png" />
+    <None Remove="Assets\Art\themes1\Food.png" />
+    <None Remove="Assets\Art\themes1\Head.png" />
+    <None Remove="Assets\Art\themes1\rbtn1.png" />
+    <None Remove="Assets\Art\themes1\rbtn2.png" />
+    <None Remove="Assets\Art\themes1\srbg.png" />
+    <None Remove="Assets\Art\themes1\thico1.png" />
+    <None Remove="Assets\Art\themes1\thico2.png" />
+    <None Remove="Assets\Art\themes2\Body.png" />
+    <None Remove="Assets\Art\themes2\crbtn.png" />
+    <None Remove="Assets\Art\themes2\DeadBody.png" />
+    <None Remove="Assets\Art\themes2\DeadHead.png" />
+    <None Remove="Assets\Art\themes2\Empty.png" />
+    <None Remove="Assets\Art\themes2\Food.png" />
+    <None Remove="Assets\Art\themes2\Head.png" />
+    <None Remove="Assets\Art\themes2\rbtn1.png" />
+    <None Remove="Assets\Art\themes2\rbtn2.png" />
+    <None Remove="Assets\Art\themes2\srbg.png" />
+    <None Remove="Assets\Art\themes2\thico1.png" />
+    <None Remove="Assets\Art\themes2\thico2.png" />
+    <None Remove="Assets\Art\themes3\Body.png" />
+    <None Remove="Assets\Art\themes3\crbtn.png" />
+    <None Remove="Assets\Art\themes3\DeadBody.png" />
+    <None Remove="Assets\Art\themes3\DeadHead.png" />
+    <None Remove="Assets\Art\themes3\Empty.png" />
+    <None Remove="Assets\Art\themes3\Food.png" />
+    <None Remove="Assets\Art\themes3\Head.png" />
+    <None Remove="Assets\Art\themes3\rbtn1.png" />
+    <None Remove="Assets\Art\themes3\rbtn2.png" />
+    <None Remove="Assets\Art\themes3\srbg.png" />
+    <None Remove="Assets\Art\themes3\thico1.png" />
+    <None Remove="Assets\Art\themes3\thico2.png" />
+    <None Remove="Assets\Art\themes4\Body.png" />
+    <None Remove="Assets\Art\themes4\crbtn.png" />
+    <None Remove="Assets\Art\themes4\DeadBody.png" />
+    <None Remove="Assets\Art\themes4\DeadHead.png" />
+    <None Remove="Assets\Art\themes4\Empty.png" />
+    <None Remove="Assets\Art\themes4\Food.png" />
+    <None Remove="Assets\Art\themes4\Head.png" />
+    <None Remove="Assets\Art\themes4\rbtn1.png" />
+    <None Remove="Assets\Art\themes4\rbtn2.png" />
+    <None Remove="Assets\Art\themes4\srbg.png" />
+    <None Remove="Assets\Art\themes4\thico1.png" />
+    <None Remove="Assets\Art\themes4\thico2.png" />
+    <None Remove="Assets\Art\themes5\Body.png" />
+    <None Remove="Assets\Art\themes5\crbtn.png" />
+    <None Remove="Assets\Art\themes5\DeadBody.png" />
+    <None Remove="Assets\Art\themes5\DeadHead.png" />
+    <None Remove="Assets\Art\themes5\Empty.png" />
+    <None Remove="Assets\Art\themes5\Food.png" />
+    <None Remove="Assets\Art\themes5\Head.png" />
+    <None Remove="Assets\Art\themes5\rbtn1.png" />
+    <None Remove="Assets\Art\themes5\rbtn2.png" />
+    <None Remove="Assets\Art\themes5\srbg.png" />
+    <None Remove="Assets\Art\themes5\thico1.png" />
+    <None Remove="Assets\Art\themes5\thico2.png" />
+    <None Remove="Assets\themes\PreBlue.png" />
+    <None Remove="Assets\themes\PreClassic.png" />
+    <None Remove="Assets\themes\PreDefault.png" />
+    <None Remove="Assets\themes\PreLight.png" />
+    <None Remove="Assets\themes\PreNoir.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="icon.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="assets\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\Art\themes1\Body.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes1\crbtn.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes1\DeadBody.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes1\DeadHead.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes1\Empty.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes1\Food.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes1\Head.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes1\rbtn1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes1\rbtn2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes1\srbg.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes1\thico1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes1\thico2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\Body.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\crbtn.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\DeadBody.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\DeadHead.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\Empty.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\Food.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\Head.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\rbtn1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\rbtn2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\srbg.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\thico1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes2\thico2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\Body.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\crbtn.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\DeadBody.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\DeadHead.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\Empty.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\Food.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\Head.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\rbtn1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\rbtn2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\srbg.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\thico1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes3\thico2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\Body.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\crbtn.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\DeadBody.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\DeadHead.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\Empty.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\Food.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\Head.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\rbtn1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\rbtn2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\srbg.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\thico1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes4\thico2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\Body.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\crbtn.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\DeadBody.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\DeadHead.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\Empty.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\Food.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\Head.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\rbtn1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\rbtn2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\srbg.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\thico1.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\Art\themes5\thico2.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\themes\PreBlue.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\themes\PreClassic.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\themes\PreDefault.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\themes\PreLight.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Assets\themes\PreNoir.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="icon.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="icon.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+</Project>

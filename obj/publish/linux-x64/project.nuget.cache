@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "KMm+LcrZ2gU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\PB95 Worm.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\KevFR\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.16\\microsoft.net.illink.tasks.10.0.16.nupkg.sha512",
+    "C:\\Users\\KevFR\\.nuget\\packages\\microsoft.netcore.app.runtime.linux-x64\\10.0.16\\microsoft.netcore.app.runtime.linux-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\KevFR\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.linux-x64\\10.0.16\\microsoft.aspnetcore.app.runtime.linux-x64.10.0.16.nupkg.sha512",
+    "C:\\Users\\KevFR\\.nuget\\packages\\microsoft.netcore.app.host.linux-x64\\10.0.16\\microsoft.netcore.app.host.linux-x64.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -8,10 +8,6 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("assets/themes/preblue.png")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("assets/themes/preclassic.png")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("assets/themes/predefault.png")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("assets/themes/prelight.png")]
-[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("assets/themes/prenoir.png")]
+[assembly: System.Windows.Resources.AssemblyAssociatedContentFileAttribute("icon.ico")]
 
 

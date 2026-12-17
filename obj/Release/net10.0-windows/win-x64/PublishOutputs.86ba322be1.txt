@@ -1,0 +1,7 @@
+C:\Users\KevFR\Desktop\GAME\Progressbar 10 Snake.pdb
+C:\Users\KevFR\Desktop\GAME\D3DCompiler_47_cor3.dll
+C:\Users\KevFR\Desktop\GAME\PenImc_cor3.dll
+C:\Users\KevFR\Desktop\GAME\PresentationNative_cor3.dll
+C:\Users\KevFR\Desktop\GAME\vcruntime140_cor3.dll
+C:\Users\KevFR\Desktop\GAME\wpfgfx_cor3.dll
+C:\Users\KevFR\Desktop\GAME\Progressbar 10 Snake.exe

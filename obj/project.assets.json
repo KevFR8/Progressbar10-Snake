@@ -13,9 +13,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\PB95 Worm.csproj",
-      "projectName": "PB95 Worm",
-      "projectPath": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\PB95 Worm.csproj",
+      "projectUniqueName": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\Progressbar 10 Snake.csproj",
+      "projectName": "Progressbar 10 Snake",
+      "projectPath": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\Progressbar 10 Snake.csproj",
       "packagesPath": "C:\\Users\\KevFR\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\obj\\",
       "projectStyle": "PackageReference",
