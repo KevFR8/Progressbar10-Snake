@@ -5,13 +5,13 @@
 https://store.steampowered.com/app/1304550/Progressbar95/?l=french&curator_clanid=43987831
 
 #### Tools used for this project
-You can find the tools I used for this fan game project:
-- IDE: Visual Studio Community 2026 
+You can find the tools I used for this fan game project: 
+- Built in C# with WPF (.NET 10.0) 
 - Graphics: Figma, Paint.NET
 
 #### System requierements 
-- Windows 11, 10 or 7
-- Linux (TBA)
-- macOS (TBA)
+- Windows only 
+- An x86 or x64 processor
+- About 100 MB of available storage
 
 
