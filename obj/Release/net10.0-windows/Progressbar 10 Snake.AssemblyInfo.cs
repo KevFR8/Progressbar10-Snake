@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Progressbar 10 Snake")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7d9b2ab02a43f5c1c40818289e39a40988b05086")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+425fe821d70f307cab645876c39e8a245640ef26")]
 [assembly: System.Reflection.AssemblyProductAttribute("Progressbar 10 Snake")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Progressbar 10 Snake")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

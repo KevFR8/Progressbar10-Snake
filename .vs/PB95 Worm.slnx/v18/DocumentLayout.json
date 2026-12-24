@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{90623122-F54C-EE7B-51FD-B2465AA24A27}|Progressbar 10 Snake.csproj|c:\\users\\kevfr\\documents\\github\\progressbar10-snake\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{90623122-F54C-EE7B-51FD-B2465AA24A27}|Progressbar 10 Snake.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{90623122-F54C-EE7B-51FD-B2465AA24A27}|Progressbar 10 Snake.csproj|c:\\users\\kevfr\\documents\\github\\progressbar10-snake\\themes.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{90623122-F54C-EE7B-51FD-B2465AA24A27}|Progressbar 10 Snake.csproj|solutionrelative:themes.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{90623122-F54C-EE7B-51FD-B2465AA24A27}|Progressbar 10 Snake.csproj|c:\\users\\kevfr\\documents\\github\\progressbar10-snake\\images.cs||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{90623122-F54C-EE7B-51FD-B2465AA24A27}|Progressbar 10 Snake.csproj|solutionrelative:images.cs||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{90623122-F54C-EE7B-51FD-B2465AA24A27}|Progressbar 10 Snake.csproj|c:\\users\\kevfr\\documents\\github\\progressbar10-snake\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{90623122-F54C-EE7B-51FD-B2465AA24A27}|Progressbar 10 Snake.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{90623122-F54C-EE7B-51FD-B2465AA24A27}|Progressbar 10 Snake.csproj|c:\\users\\kevfr\\documents\\github\\progressbar10-snake\\themes.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -42,7 +42,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,7 +50,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "PB95 Worm",
               "DocumentMoniker": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\Progressbar 10 Snake.csproj",
               "RelativeDocumentMoniker": "Progressbar 10 Snake.csproj",
@@ -58,12 +58,11 @@
               "RelativeToolTip": "Progressbar 10 Snake.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-17T09:50:46.147Z",
-              "EditorCaption": "",
               "OwnerCaption": "PB95 Worm"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Themes.xaml",
               "DocumentMoniker": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\Themes.xaml",
               "RelativeDocumentMoniker": "Themes.xaml",
@@ -76,7 +75,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Images.cs",
               "DocumentMoniker": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\Images.cs",
               "RelativeDocumentMoniker": "Images.cs",
@@ -88,7 +87,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\KevFR\\Documents\\GitHub\\Progressbar10-Snake\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
@@ -96,6 +95,7 @@
               "RelativeToolTip": "MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-12-16T08:55:07.945Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
